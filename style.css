@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Varela+Round&display=swap');
+
+:root {
+    --bg-color: #fce4ec; /* Pink 50 */
+    --container-bg: #fff;
+    --text-color: #880e4f;
+    --accent-color: #f06292;
+    --border-color: #f8bbd0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Varela Round', sans-serif;
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: var(--text-color);
+}
+
+.game-container {
+    background-color: var(--container-bg);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(240, 98, 146, 0.2);
+    text-align: center;
+    border: 4px solid var(--border-color);
+}
+
+h1 {
+    font-family: 'Fredoka One', cursive;
+    color: var(--accent-color);
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+}
+
+.instructions {
+    margin-bottom: 1.5rem;
+    font-size: 1.2rem;
+    color: #ec407a;
+}
+
+canvas {
+    background-color: #e1f5fe; /* Light Blue */
+    border: 4px solid var(--accent-color);
+    border-radius: 10px;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.05);
+    display: block;
+    margin: 0 auto;
+}
