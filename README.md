@@ -2,8 +2,6 @@
 
 A cute, probability-based 2D crane game built with HTML5 Canvas.
 
-![Game Screenshot](https://github.com/user-attachments/assets/placeholder)
-
 ## 🎮 How to Play
 
 1.  **Move**: Use `Left Arrow` / `Right Arrow` to position the crane.
